@@ -1,0 +1,9 @@
+Editorial newspaper front-page collage, square format, photojournalism style, dramatic and clean, readable at small size. At the very top, a bold newspaper masthead in large clean capital letters reads exactly: "3 DECEMBER 2026". Below the masthead, five news panels with thin white borders:
+
+1. LARGE LEAD PANEL (top, wide): a huge oil tanker on fire in a narrow sea strait, thick black smoke and orange flames from its hull, naval patrol boats nearby, hazy mountains behind. Short bold caption under it: "HORMUZ TANKER BURNS"
+2. Panel: a damaged European city building with shattered windows and smoke after a missile strike at dawn, rescue workers below. Caption: "KYIV STRUCK AGAIN"
+3. Panel: a tech CEO in a black leather jacket testifying at a congressional hearing table with microphones, a giant glowing computer chip beside him. Caption: "CHIP CHIEF GRILLED"
+4. Panel: a flooded Himalayan village, brown floodwater up to rooftops, mountains behind. Caption: "NEPAL: 4,000 DECLARED DEAD"
+5. Panel: a small overcrowded migrant boat on rough open sea under a grey sky. Caption: "100+ LOST AT SEA"
+
+All text must be spelled exactly as given, large, bold, clean sans-serif, no other words anywhere. No logos, no watermarks. High contrast, sharp focus, professional news illustration.
